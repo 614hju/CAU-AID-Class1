@@ -61,5 +61,6 @@ Modify the dataset loading path in the script if necessary.
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by http://github.com/614hju
+Developed by [하정욱](https://github.com/614hju)
+
 ---
