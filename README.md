@@ -9,21 +9,21 @@
 
 4. Input sepal.length and petal.length in the format value1,value2 to predict the iris species.
 
-##Example
-##Console Interaction:
+## Example
+## Console Interaction:
 Enter the number of neighbors (k) for KNN: 3
 Model Accuracy: 0.96
 Balanced Accuracy: 0.95
 Enter the sepal.length and petal.length for the iris in the format 'sepal_length,petal_length': 5.1,1.8
 Predicted Label: Virginica
 
-##Notes
+## Notes
 Ensure that the input for predictions is numeric and follows the correct format (value1,value2).
 
 Modify the dataset loading path in the script if necessary.
 
-##License
+## License
 This project is licensed under the MIT License.
 
-##Author
+## Author
 Developed by 하정욱 [# CAU-AID-Class1](https://github.com/614hju)
